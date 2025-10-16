@@ -1,0 +1,30 @@
+{
+  "accountAssociation": {
+    "header": "eyJmaWQiOjkxNTIsInR5cGUiOiJjdXN0b2R5Iiwia2V5IjoiMHgwMmVmNzkwRGQ3OTkzQTM1ZkQ4NDdDMDUzRURkQUU5NDBEMDU1NTk2In0",
+    "payload": "eyJkb21haW4iOiJldmVudGJhZGdlLnh5eiJ9",
+    "signature": "MHgxMGQwZGU4ZGYwZDUwZTdmMGIxN2YxMTU2NDI1MjRmZTY0MTUyZGU4ZGU1MWU0MThiYjU4ZjVmZmQxYjRjNDBiNGVlZTRhNDcwNmVmNjhlMzQ0ZGQ5MDBkYmQyMmNlMmVlZGY5ZGQ0N2JlNWRmNzMwYzUxNjE4OWVjZDJjY2Y0MDFj"
+  },
+  "frame": {
+    "version": "next",
+    "name": "EventBadge",
+    "iconUrl": "https://eventbadge.xyz/icon-256x256.png",
+    "splashImageUrl": "https://eventbadge.xyz/splash-200x200.png",
+    "splashBackgroundColor": "#0a1929",
+    "homeUrl": "https://eventbadge.xyz",
+    "webhookUrl": "https://eventbadge.xyz/api/webhook",
+    "subtitle": "Verifiable Attendance Badges",
+    "description": "Mint free, verifiable NFT badges when attending events or streams, enhancing onchain identity and fostering community engagement.",
+    "screenshotUrls": [
+      "https://eventbadge.xyz/screenshot-1.png",
+      "https://eventbadge.xyz/screenshot-2.png",
+      "https://eventbadge.xyz/screenshot-3.png"
+    ],
+    "primaryCategory": "social",
+    "tags": ["events", "nft", "badges", "attendance", "community"],
+    "heroImageUrl": "https://eventbadge.xyz/hero.png",
+    "tagline": "Mint verifiable attendance badges",
+    "ogTitle": "EventBadge - Verifiable Attendance on Base",
+    "ogDescription": "Mint free, verifiable NFT badges for events and streams on Base.",
+    "ogImageUrl": "https://eventbadge.xyz/og-image.png"
+  }
+}
