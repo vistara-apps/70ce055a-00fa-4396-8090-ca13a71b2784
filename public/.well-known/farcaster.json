@@ -1,0 +1,36 @@
+{
+  "accountAssociation": {
+    "header": "",
+    "payload": "",
+    "signature": ""
+  },
+  "frame": {
+    "version": "1",
+    "name": "EventBadge",
+    "iconUrl": "https://0co.to/images/zara-2.png",
+    "homeUrl": "https://app-a71b2784-mybs.vercel.app",
+    "imageUrl": "https://70ce055a-00fa-4396-8090-ca13a71b2784.vercel.app/image.png",
+    "splashImageUrl": "https://70ce055a-00fa-4396-8090-ca13a71b2784.vercel.app/splash.png",
+    "splashBackgroundColor": "#000000",
+    "webhookUrl": "https://app-a71b2784-mybs.vercel.app/api/webhook",
+    "subtitle": "Built with Zara",
+    "description": "EventBadge is a Base Mini App built with Zara.",
+    "screenshotUrls": [
+      "https://70ce055a-00fa-4396-8090-ca13a71b2784.vercel.app/screenshot1.png",
+      "https://70ce055a-00fa-4396-8090-ca13a71b2784.vercel.app/screenshot2.png"
+    ],
+    "primaryCategory": "social",
+    "tags": [
+      "base",
+      "miniapp",
+      "onchainkit"
+    ],
+    "heroImageUrl": "https://70ce055a-00fa-4396-8090-ca13a71b2784.vercel.app/hero.png",
+    "tagline": "EventBadge",
+    "buttonTitle": "Open mini app",
+    "ogTitle": "EventBadge",
+    "ogDescription": "EventBadge is a Base Mini App built with Zara.",
+    "ogImageUrl": "https://70ce055a-00fa-4396-8090-ca13a71b2784.vercel.app/og-image.png",
+    "castShareUrl": "https://warpcast.com/~/compose?text=Check+out+EventBadge+at+https%3A%2F%2F70ce055a-00fa-4396-8090-ca13a71b2784.vercel.app"
+  }
+}

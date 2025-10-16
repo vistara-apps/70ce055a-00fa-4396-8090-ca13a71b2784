@@ -1,0 +1,14 @@
+{
+  "name": "EventBadge",
+  "description": "EventBadge is a Base Mini App built with Zara.",
+  "image": "https://dummyimage.com/1200x628/0a0b0d/ffffff.png&text=OG",
+  "external_url": "https://70ce055a-00fa-4396-8090-ca13a71b2784.vercel.app",
+  "properties": {
+    "app": {
+      "name": "EventBadge",
+      "description": "EventBadge is a Base Mini App built with Zara.",
+      "url": "https://70ce055a-00fa-4396-8090-ca13a71b2784.vercel.app",
+      "icon": "https://0co.to/images/zara-2.png"
+    }
+  }
+}
